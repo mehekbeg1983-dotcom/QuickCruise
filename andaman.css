@@ -1,0 +1,324 @@
+
+/* =====================================
+   QUICKCRUISE - ANDAMAN DESTINATION PAGE
+   ===================================== */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f1f0e6;
+    color: #263f3d;
+    line-height: 1.7;
+}
+
+/* NAVBAR */
+.navbar {
+    width: 100%;
+    min-height: 115px;
+    background-color: #fffdf8;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 12px 7%;
+}
+
+.logo img {
+    width: 100px;
+    height: 100px;
+    object-fit: contain;
+}
+
+.navbar nav {
+    display: flex;
+    gap: 35px;
+}
+
+.navbar nav a {
+    text-decoration: none;
+    color: #56334f;
+    font-size: 18px;
+    font-weight: 500;
+}
+
+.navbar nav a:hover {
+    color: #397b70;
+}
+
+/* HERO SECTION */
+.hero {
+    width: 100%;
+    height: 420px;
+    background:
+        linear-gradient(rgba(0,0,0,0.35), rgba(0,0,0,0.35)),
+        url("https://images.unsplash.com/photo-1518509562904-e7ef99cdcc86")
+        center/cover no-repeat;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    color: white;
+    padding: 20px;
+}
+
+.hero h1 {
+    font-size: 48px;
+    margin-bottom: 10px;
+}
+
+.hero p {
+    font-size: 20px;
+}
+.intro {
+    text-align: center;
+    padding: 65px 10%;
+}
+
+.intro h2 {
+    font-size: 32px;
+    margin-bottom: 18px;
+}
+
+.intro p {
+    font-size: 21px;
+    line-height: 1.9;
+}
+
+
+/* WELCOME SECTION */
+.welcome {
+    text-align: center;
+    padding: 45px 10%;
+}
+
+.welcome h2 {
+    font-size: 30px;
+    margin-bottom: 12px;
+    color: #355b60;
+}
+
+.welcome p {
+    max-width: 1000px;
+    margin: auto;
+    font-size: 17px;
+    line-height: 1.8;
+}
+.section {
+    padding: 35px 7% 65px;
+    text-align: center;
+}
+
+.section h2 {
+    font-size: 38px;
+    margin-bottom: 35px;
+}
+
+
+/* SECTION HEADINGS */
+.section-title {
+    text-align: center;
+    font-size: 32px;
+    color: #355b60;
+    margin: 35px 0 30px;
+}
+
+/* GRID CONTAINER */
+.card-container {
+    width: 86%;
+    max-width: 1350px;
+    margin: 0 auto 60px;
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 28px;
+    align-items: stretch;
+}
+
+/* INDIVIDUAL CARD */
+.card {
+    background-color: white;
+    border-radius: 16px;
+    overflow: hidden;
+    box-shadow: 0 4px 14px rgba(0,0,0,0.12);
+    transition: transform 0.3s ease;
+    text-align: left;
+}
+
+.card:hover {
+    transform: translateY(-8px);
+}
+
+/* CARD IMAGE */
+.card img {
+    width: 100%;
+    height: 235px;
+    object-fit: cover;
+    display: block;
+}
+
+/* CARD CONTENT */
+.card-content {
+    padding: 18px 22px 22px;
+}
+
+.card-content h3 {
+    font-size: 24px;
+    margin-bottom: 12px;
+    color: #355b60;
+}
+
+.card-content p {
+    font-size: 16px;
+    line-height: 1.7;
+    margin-bottom: 15px;
+    color: #344746;
+}
+
+.card-content a {
+    display: inline-block;
+    color: #397b70;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.card-content a:hover {
+    text-decoration: underline;
+}
+
+/* FOOD AND HOTEL SECTIONS */
+.food-section,
+.hotel-section {
+    padding-top: 10px;
+}
+.tips {
+    background-color:  #4b2c50;
+    margin: 0;
+    padding: 60px 45px;
+    border-radius: 20px;
+    text-align: left;
+    color:  white;
+}
+
+.tips h2 {
+    font-size: 36px;
+    margin-bottom: 25px;
+}
+
+.tips p {
+    font-size: 23px;
+    margin-bottom: 18px;
+}
+
+.back-button {
+    text-align: center;
+    padding: 60px 20px 70px;
+}
+
+.back-button a {
+    display: inline-block;
+    background-color: #4b2c50;
+    color: white;
+    text-decoration: none;
+    padding: 20px 38px;
+    border-radius: 40px;
+    font-size: 23px;
+    transition: 0.3s;
+}
+
+.back-button a:hover {
+    background-color: #548477;
+}
+
+
+/* FOOTER */
+footer {
+    background-color: #4b2c50;
+    color: white;
+    text-align: center;
+    padding: 22px;
+    margin-top: 35px;
+}
+
+/* TABLET */
+@media (max-width: 900px) {
+
+    .card-container {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .hero h1 {
+        font-size: 48px;
+    }
+}
+
+
+/* MOBILE RESPONSIVE */
+
+@media (max-width: 600px) {
+
+    .hero {
+        height: 270px;
+    }
+
+    .hero h1 {
+        font-size: 38px;
+    }
+
+    .hero p {
+        font-size: 18px;
+    }
+
+    .intro {
+        padding: 40px 7%;
+    }
+
+    .intro h2 {
+        font-size: 26px;
+    }
+
+    .intro p {
+        font-size: 17px;
+    }
+
+    .section {
+        padding: 30px 6% 45px;
+    }
+
+    .section h2 {
+        font-size: 29px;
+    }
+
+    .card-container {
+        grid-template-columns: 1fr;
+        gap: 25px;
+    }
+
+    .card img {
+        height: 220px;
+    }
+
+    .travel-tips {
+        padding: 35px 22px;
+    }
+
+    .travel-tips h2 {
+        font-size: 28px;
+    }
+
+    .travel-tips p {
+        font-size: 17px;
+    }
+
+    .back-button a {
+        font-size: 18px;
+        padding: 16px 25px;
+    }
+
+    footer {
+        font-size: 17px;
+    }
+}

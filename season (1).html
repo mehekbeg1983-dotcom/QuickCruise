@@ -1,0 +1,356 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>QuickCruise | Explore by Season</title>
+
+    <style>
+        :root {
+            --oat: #F2E9D9;
+            --plum: #59334F;
+            --plum-light: #B99BAF;
+            --white: #FFFCF7;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+        }
+
+        body {
+            background: var(--oat);
+            color: var(--plum);
+        }
+
+        /* HEADER */
+
+        header {
+            background: var(--white);
+            padding: 20px 7%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            box-shadow: 0 2px 10px rgba(89,51,79,0.08);
+        }
+
+        .logo {
+            color: var(--plum);
+            font-size: 28px;
+            font-weight: bold;
+            text-decoration: none;
+        }
+
+        nav a {
+            color: var(--plum);
+            text-decoration: none;
+            margin-left: 22px;
+            font-size: 15px;
+        }
+
+        nav a:hover {
+            color: var(--plum-light);
+        }
+
+        /* HERO */
+
+        .hero {
+            height: 330px;
+            background:
+                linear-gradient(rgba(40,20,38,0.4),
+                                rgba(40,20,38,0.4)),
+                url("https://images.unsplash.com/photo-1470770841072-f978cf4d019e")
+                center/cover;
+
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            color: white;
+            padding: 20px;
+        }
+
+        .hero h1 {
+            font-size: 40px;
+            margin-bottom: 15px;
+        }
+
+        .hero p {
+            font-size: 17px;
+        }
+
+        /* SEASON SECTION */
+
+        .season-section {
+            background: var(--oat);
+            padding: 40px 15px 60px;
+            text-align: center;
+        }
+
+        .season-section h2 {
+            color: var(--plum);
+            font-size: 30px;
+            margin-bottom: 12px;
+        }
+
+        .season-section > p {
+            margin-bottom: 28px;
+            font-size: 15px;
+        }
+
+        /* TWO BY TWO LAYOUT */
+
+        .season-container {
+            max-width: 620px;
+            width: 100%;
+            margin: auto;
+
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-between;
+            gap: 10px;
+        }
+
+        /* SEASON CARDS */
+
+        .season-card {
+            display: flex;
+            width: calc(50% - 5px);
+            height: 300px;
+
+            position: relative;
+            overflow: hidden;
+
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+
+            border-radius: 16px;
+            text-decoration: none;
+            color: white;
+
+            cursor: pointer;
+            transition: transform 0.3s ease;
+        }
+
+        /* BACKGROUND IMAGE */
+
+        .season-card img {
+            position: absolute;
+            top: 0;
+            left: 0;
+
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+
+        /* DARK OVERLAY */
+
+        .season-card::after {
+            content: "";
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+
+            background: rgba(45,25,43,0.42);
+            transition: background 0.3s;
+        }
+
+        /* TEXT */
+
+        .season-card h3,
+        .season-card p {
+            position: relative;
+            z-index: 2;
+            color: white;
+        }
+
+        .season-card h3 {
+            font-size: 21px;
+            margin-bottom: 10px;
+        }
+
+        .season-card p {
+            font-size: 13px;
+        }
+
+        .season-card:hover {
+            transform: scale(0.98);
+        }
+
+        .season-card:hover::after {
+            background: rgba(45,25,43,0.22);
+        }
+
+        /* FOOTER */
+
+        footer {
+            background: var(--plum);
+            color: var(--oat);
+            text-align: center;
+            padding: 25px;
+        }
+
+        /* TABLET */
+
+        @media (max-width: 768px) {
+            .hero {
+                height: 270px;
+            }
+
+            .hero h1 {
+                font-size: 30px;
+            }
+
+            .season-container {
+                max-width: 520px;
+            }
+
+            .season-card {
+                height: 250px;
+            }
+        }
+
+        /* MOBILE */
+
+        @media (max-width: 480px) {
+            header {
+                flex-direction: column;
+                gap: 15px;
+            }
+
+            nav a {
+                margin: 0 6px;
+                font-size: 13px;
+            }
+
+            .season-card {
+                height: 170px;
+                border-radius: 12px;
+            }
+
+            .season-card h3 {
+                font-size: 14px;
+            }
+
+            .season-card p {
+                font-size: 10px;
+            }
+
+            .season-section h2 {
+                font-size: 25px;
+            }
+
+            .hero h1 {
+                font-size: 27px;
+            }
+        }
+    </style>
+</head>
+
+    <!-- HEADER -->
+
+    <header>
+        <a href="index.html" class="logo">QuickCruise.</a>
+
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="season.html">Explore</a>
+            <a href="#seasons">Seasons</a>
+        </nav>
+    </header>
+
+
+    <!-- HERO BANNER -->
+
+    <section class="hero">
+        <div>
+            <h1>Every Season Has a Destination</h1>
+            <p>Choose your favourite season and discover your next adventure!</p>
+        </div>
+    </section>
+
+
+    <!-- SEASON SELECTION -->
+
+    <section class="season-section" id="seasons">
+
+        <h2>Choose Your Season</h2>
+
+        <p>Every season brings a new adventure. Where would you like to go?</p>
+
+        <div class="season-container">
+
+            <!-- SUMMER -->
+
+            <a href="summer.html" class="season-card">
+
+                <img
+                    src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e"
+                    alt="Summer beach">
+
+                <h3>SUMMER</h3>
+                <p>March - May</p>
+
+            </a>
+
+
+            <!-- MONSOON -->
+
+            <a href="monsoon.html" class="season-card">
+
+                <img
+                    src="https://images.unsplash.com/photo-1511497584788-876760111969"
+                    alt="Monsoon forest">
+
+                <h3>MONSOON</h3>
+                <p>June - September</p>
+
+            </a>
+
+
+            <!-- AUTUMN -->
+
+            <a href="autumn.html" class="season-card">
+
+                <img
+                    src="https://images.unsplash.com/photo-1507371341162-763b5e419408"
+                    alt="Autumn landscape">
+
+                <h3>AUTUMN</h3>
+                <p>October - November</p>
+
+            </a>
+
+
+            <!-- WINTER -->
+
+            <a href="winter.html" class="season-card">
+
+                <img
+                    src="https://images.unsplash.com/photo-1517299321609-52687d1bc55a"
+                    alt="Winter landscape">
+
+                <h3>WINTER</h3>
+                <p>December - February</p>
+
+            </a>
+
+        </div>
+
+    </section>
+
+
+    <!-- FOOTER -->
+
+    <footer>
+        <p>© 2026 QuickCruise. Explore More. Travel Better.</p>
+    </footer>
+
+</body>
+</html>

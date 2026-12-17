@@ -1,0 +1,207 @@
+
+ *{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f7f1e9;
+    color: #211d3b;
+}
+
+/* Header */
+header {
+    background-color: #4b2d50;
+        color: white;
+        padding: 22px 7%;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+}
+
+.brand-logo img {
+    width: 120px;
+    height: auto;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin-left: 25px;
+    font-size: 16px;
+}
+
+nav a:hover {
+    color: #d8c5a5;
+}
+
+/* Hero Section */
+.hero {
+    height: 400px;
+    background-image:
+        linear-gradient(rgba(33, 29, 59, 0.4),
+        rgba(33, 29, 59, 0.4)),
+        url("https://images.unsplash.com/photo-1511497584788-876760111969");
+
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    color: white;
+    padding: 20px;
+}
+
+.hero h1 {
+    font-size: 60px;
+    margin-bottom: 15px;
+}
+
+.hero p {
+    font-size: 20px;
+}
+
+/* Introduction */
+.intro {
+    text-align: center;
+    padding: 50px 30px 80px;
+}
+
+.intro h2 {
+    font-size: 28px;
+    margin-bottom: 20px;
+}
+
+.intro p {
+    font-size: 18px;
+    line-height: 1.7;
+    max-width: 950px;
+    margin: auto;
+}
+
+/* Content Sections */
+.section {
+    padding: 20px 4.8% 60px;
+}
+
+.section h2 {
+    font-size: 34px;
+    text-align: center;
+    margin-bottom: 35px;
+}
+
+/* Cards */
+.card-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 24px;
+}
+
+.card {
+    background-color: white;
+    border-radius: 13px;
+    overflow: hidden;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.10);
+    transition: transform 0.3s ease;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+}
+
+.card img {
+    width: 100%;
+    height: 190px;
+    object-fit: cover;
+}
+
+.card-content {
+    padding: 18px;
+}
+
+.card-content h3 {
+    font-size: 18px;
+    margin-bottom: 10px;
+}
+
+.card-content p {
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+.travel-tips {
+    background-color: #eadfea;
+    margin: 0;
+    padding: 60px 45px;
+    border-radius: 20px;
+    text-align: left;
+    color: #392638;
+}
+
+.travel-tips h2 {
+    font-size: 36px;
+    margin-bottom: 25px;
+}
+
+.travel-tips p {
+    font-size: 23px;
+    margin-bottom: 18px;
+}
+
+/* Back Link */
+.back-link {
+    display: block;
+    width: fit-content;
+    margin: 20px auto 40px;
+    color: #211d3b;
+    font-size: 16px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.back-link:hover {
+    text-decoration: underline;
+}
+
+/* Footer */
+footer {
+    background-color: #4b2c50;
+    color: white;
+    text-align: center;
+    padding: 25px;
+    font-size: 16px;
+}
+
+/* Responsive Design */
+@media (max-width: 900px) {
+    .card-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 600px) {
+    .card-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .hero h1 {
+        font-size: 40px;
+    }
+
+    .hero p {
+        font-size: 17px;
+    }
+
+    .section h2 {
+        font-size: 28px;
+    }
+
+    nav a {
+        margin-left: 10px;
+        font-size: 14px;
+    }
+}

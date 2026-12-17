@@ -1,0 +1,662 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Explore Darjeeling | QuickCruise</title>
+
+<style>
+:root {
+    --oat: #F2E9D9;
+    --plum: #59334F;
+    --plum-light: #B99BAF;
+    --white: #FFFCF7;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background: var(--oat);
+    color: var(--plum);
+}
+
+/* HEADER */
+
+header {
+    background: var(--white);
+    padding: 12px 6%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    box-shadow: 0 2px 10px rgba(89,51,79,0.12);
+}
+
+.logo {
+    display: inline-flex;
+    width: 75px;
+    height: 75px;
+    flex: 0 0 75px;
+    overflow: hidden;
+    border-radius: 50%;
+    border: 3px solid var(--plum-light);
+}
+
+.logo img {
+    width: 75px;
+    height: 75px;
+    max-width: 75px;
+    object-fit: cover;
+    border-radius: 50%;
+}
+
+nav a {
+    color: var(--plum);
+    text-decoration: none;
+    margin-left: 22px;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: var(--plum-light);
+}
+
+/* HERO */
+
+.hero {
+    min-height: 380px;
+    background:
+    linear-gradient(rgba(40,20,35,0.35),rgba(40,20,35,0.50)),
+    url("https://static.toiimg.com/photo/109270441.cms");
+
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    color: white;
+    padding: 30px;
+}
+
+.hero h1 {
+    font-size: 48px;
+    margin-bottom: 15px;
+}
+
+.hero p {
+    font-size: 19px;
+}
+
+/* INTRODUCTION */
+
+.intro {
+    text-align: center;
+    padding: 55px 10%;
+}
+
+.intro h2 {
+    font-size: 30px;
+    margin-bottom: 15px;
+}
+
+.intro p {
+    font-size: 17px;
+    line-height: 1.8;
+}
+
+/* SECTIONS */
+
+.section {
+    padding: 35px 7%;
+}
+
+.section h2 {
+    text-align: center;
+    font-size: 29px;
+    margin-bottom: 30px;
+}
+
+/* CARDS */
+
+.cards {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.card {
+    background: var(--white);
+    border-radius: 16px;
+    overflow: hidden;
+    box-shadow: 0 5px 15px rgba(89,51,79,0.12);
+    transition: transform 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-6px);
+}
+
+.card img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    display: block;
+}
+
+.card-info {
+    padding: 20px;
+}
+
+.card-info h3 {
+    font-size: 20px;
+    margin-bottom: 10px;
+}
+
+.card-info p {
+    line-height: 1.6;
+    font-size: 15px;
+}
+
+/* LOCAL FOOD */
+
+.food-note {
+    background: #EADDE8;
+    margin: 35px 7%;
+    padding: 30px;
+    border-radius: 15px;
+    text-align: center;
+}
+
+.food-note h2 {
+    margin-bottom: 15px;
+}
+
+.food-note p {
+    line-height: 1.8;
+}
+
+/* TRAVEL TIPS */
+
+.tips {
+    margin: 40px 7%;
+    padding: 30px;
+    background: #EADDE8;
+    border-radius: 15px;
+}
+
+.tips h2 {
+    margin-bottom: 15px;
+}
+
+.tips p {
+    line-height: 2;
+}
+
+/* BACK BUTTON */
+
+.back {
+    text-align: center;
+    padding: 20px 20px 45px;
+}
+
+.back a {
+    display: inline-block;
+    background: var(--plum);
+    color: white;
+    text-decoration: none;
+    padding: 14px 28px;
+    border-radius: 30px;
+}
+
+.back a:hover {
+    background: #754B6B;
+}
+
+/* SIMPLE FOOTER */
+
+footer {
+    background: var(--plum);
+    color: white;
+    text-align: center;
+    padding: 22px;
+    font-size: 15px;
+}
+
+/* MOBILE VIEW */
+
+@media (max-width: 600px) {
+    header {
+        flex-direction: column;
+        gap: 12px;
+    }
+
+    nav a {
+        margin: 0 8px;
+    }
+
+    .hero h1 {
+        font-size: 36px;
+    }
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- HEADER -->
+
+<header>
+
+    <a href="index.html" class="logo">
+        <img src="quickcruise-logo.jpg" alt="QuickCruise Logo">
+    </a>
+
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="season.html">Seasons</a>
+        <a href="summer.html">Summer</a>
+    </nav>
+
+</header>
+
+
+<!-- HERO BANNER -->
+
+<section class="hero">
+
+    <h1>Discover Darjeeling</h1>
+
+    <p>Where endless tea gardens meet the majestic Himalayas.</p>
+
+</section>
+
+
+<!-- INTRODUCTION -->
+
+<section class="intro">
+
+    <h2>Welcome to Darjeeling</h2>
+
+    <p>
+        Nestled in the foothills of the Eastern Himalayas in West Bengal,
+        Darjeeling is one of India's most charming hill stations.
+        Famous for its breathtaking views of Mount Kanchenjunga,
+        endless tea plantations, colonial architecture and
+        historic toy train, this destination offers a perfect
+        combination of nature, culture and adventure.
+
+        Whether you are enjoying a cup of freshly brewed tea,
+        exploring peaceful monasteries or watching the sunrise
+        over the mountains, Darjeeling promises an unforgettable
+        experience for every traveller.
+    </p>
+
+</section>
+
+
+<!-- TOURIST ATTRACTIONS -->
+
+<section class="section">
+
+    <h2>Must-Visit Tourist Attractions</h2>
+
+    <div class="cards">
+
+        <div class="card">
+
+            <img
+            src="https://s7ap1.scene7.com/is/image/incredibleindia/tiger-hill-darjeeling-west-bengal-1-attr-hero?qlt=82&ts=1726643210594"
+            alt="Mountain sunrise">
+
+            <div class="card-info">
+
+                <h3>Tiger Hill</h3>
+
+                <p>
+                    Famous for its spectacular sunrise views,
+                    Tiger Hill offers a magical sight of the
+                    first rays of sunlight illuminating the
+                    snow-covered peaks of Kanchenjunga.
+                </p>
+
+            </div>
+
+        </div>
+
+
+        <div class="card">
+
+            <img
+            src="https://www.trawell.in/admin/images/upload/646902714Darjeeling_Batasia_Loop_Main.jpg"
+            alt="Beautiful mountain landscape">
+
+            <div class="card-info">
+
+                <h3>Batasia Loop</h3>
+
+                <p>
+                    A fascinating spiral railway track where
+                    the famous Darjeeling Toy Train makes
+                    its way through beautiful mountain
+                    scenery and landscaped gardens.
+                </p>
+
+            </div>
+
+        </div>
+
+
+        <div class="card">
+
+            <img
+            src="https://www.trawell.in/admin/images/upload/646902927Darjeeling_Happy_Valley_Tea_Estate_Main.jpg"
+            alt="Tea plantation">
+
+            <div class="card-info">
+
+                <h3>Happy Valley Tea Estate</h3>
+
+                <p>
+                    Explore beautiful green tea gardens
+                    and discover the traditional process
+                    behind the world-famous Darjeeling tea.
+                </p>
+
+            </div>
+
+        </div>
+
+
+        <div class="card">
+
+            <img
+            src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS8e-mIfLV3UMCKU_VjlBgdshL18WK5fU8561_-g1yIOQ&s=10"
+            alt="Mountain scenery">
+
+            <div class="card-info">
+
+                <h3>Darjeeling Toy Train</h3>
+
+                <p>
+                    Experience a memorable ride aboard
+                    the UNESCO-listed Darjeeling Himalayan
+                    Railway, travelling through beautiful
+                    hills, villages and mountain landscapes.
+                </p>
+
+            </div>
+
+        </div>
+
+
+        <div class="card">
+
+            <img
+            src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9Raq_4yfwXHkXQyFwhZeYsVVVmstdCbqebGEs6YqS7gp9GmhpmgmxNwdqVe7w05m3JswBf3Imd0yzC4wUDjAwETUyieiwzG7ePgVHVUur6gSHU8xgGQrHSB8R8B3Ko-CsPAkdmZ=s1360-w1360-h1020-rw"
+            alt="Peaceful forest">
+
+            <div class="card-info">
+
+                <h3>Peace Pagoda</h3>
+
+                <p>
+                    Visit this beautiful white Buddhist
+                    monument surrounded by peaceful
+                    surroundings and panoramic views.
+                </p>
+
+            </div>
+
+        </div>
+
+
+        <div class="card">
+
+            <img
+            src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRoqW4S9H_8f7xg8wSvNCgqxMznmNJscUkyBATSw3Rtf2Tx1VYhhl9ySHF5&s=10"
+            alt="Himalayan mountains">
+
+            <div class="card-info">
+
+                <h3>Padmaja Naidu Himalayan Zoo</h3>
+
+                <p>
+                    Discover Himalayan wildlife, including
+                    the famous red panda and snow leopard,
+                    at this high-altitude zoological park.
+                </p>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- RESTAURANTS AND CAFES -->
+
+<section class="section">
+
+    <h2>Popular Restaurants and Cafes</h2>
+
+    <div class="cards">
+
+
+        <div class="card">
+
+            <img
+            src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9S5N5TfOl8INm2f97kWFOcQjQ6I8apAVB_Bo_xPgvqz9o0GWXIfEbdl8fytaXyQbUvuuDUxHX0f_dg-CglyiBc-FsjO8m53bKto6rWW1ycUNTFvKrS02aWRr1tEVbodoFlsZT5lGQ=s1360-w1360-h1020-rw"
+            alt="Restaurant interior">
+
+            <div class="card-info">
+
+                <h3>Glenary's</h3>
+
+                <p>
+                    One of Darjeeling's iconic dining spots,
+                    famous for its bakery, delicious desserts,
+                    continental food and charming atmosphere.
+                </p>
+
+            </div>
+
+        </div>
+
+
+        <div class="card">
+
+            <img
+            src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9SidIP158xqt2SL5e3vGA2CEqRVr-oA7mAKk88q7r86nLxMGdPbGudWbknr7QcDQZXaFpjTc3bUXqo7fPAYn0Ahq0yZcRGMmkjCJbQHyExJ-eFegVGjHGNvtMwciE5mDwazDren9wJfSrEg=s1360-w1360-h1020-rw"
+            alt="Cozy cafe">
+
+            <div class="card-info">
+
+                <h3>Keventer's</h3>
+
+                <p>
+                    A popular breakfast destination known
+                    for its delicious breakfast platters,
+                    sandwiches, hot chocolate and
+                    beautiful mountain views.
+                </p>
+
+            </div>
+
+        </div>
+
+
+        <div class="card">
+
+            <img
+            src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9TWn6srN4Nt71B8TMu2EoEOwxcLihexQUxnOjMhMqsuSr_89yNszjhl5cnOY5D_BAkifEVihDCyCNkcdpfgjqSS6giZaut8ceEs0pmEa3vnwzSgvqJKy532Rnl6yJ9eqRGn_Nbivl4Wesye=s1360-w1360-h1020-rw"
+            alt="Restaurant dining area">
+
+            <div class="card-info">
+
+                <h3>Kunga Restaurant</h3>
+
+                <p>
+                    A cosy Tibetan restaurant where visitors
+                    can enjoy comforting momos, thukpa and
+                    other Tibetan and Chinese dishes.
+                </p>
+
+            </div>
+
+        </div>
+
+</section>
+
+
+<!-- LOCAL FOOD -->
+
+<section class="food-note">
+
+    <h2>Local Food You Must Try</h2>
+
+    <p>
+        Darjeeling is a paradise for food lovers!
+        Make sure to try delicious momos, steaming bowls
+        of thukpa, traditional Tibetan bread, aloo dum
+        and local delicacies.
+
+        And of course, no trip to Darjeeling is complete
+        without enjoying a freshly brewed cup of
+        authentic Darjeeling tea.
+    </p>
+
+</section>
+
+
+<!-- HOTELS AND STAYS -->
+
+<section class="section">
+
+    <h2>Where to Stay in Darjeeling</h2>
+
+    <div class="cards">
+
+
+        <div class="card">
+
+            <img
+            src="https://lh3.googleusercontent.com/grass-cs/AABkmLetaBvz03mkQ8YTbvkWEB1wG91TVU7pVGw4uQsdhWsAbxMVX_p3pu84KuAQatdJdktOkTuiC-IwhN80WFC4aalIKUommFB0Nm7r5KzS_YNhW8KnGpAQIxbwUYJhBtezaO1pLVyy=s1360-w1360-h1020-rw"
+            alt="Heritage hotel">
+
+            <div class="card-info">
+
+                <h3>Windamere Hotel</h3>
+
+                <p>
+                    A beautiful heritage property with
+                    colonial charm, traditional hospitality
+                    and a peaceful atmosphere overlooking
+                    the surrounding hills.
+                </p>
+
+            </div>
+
+        </div>
+
+
+        <div class="card">
+
+            <img
+            src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9S5e8X7mCQmEVL6bJzOg4-ZttJ4I4oO7DEe3dSniQ2y_DgYrJL--FVr3aiCEKwurWjt-2AtAF3L4jhAwFbfB0lZxA8ibtoRkAfPlWABG4wCPbx9iqNP9CyppakHMTqiK10p_yXJJsq84Gya=s1360-w1360-h1020-rw"
+            alt="Luxury hotel">
+
+            <div class="card-info">
+
+                <h3>Ramada by Wyndham Darjeeling</h3>
+
+                <p>
+                    A comfortable hotel in a convenient
+                    location, offering modern facilities
+                    and easy access to popular attractions
+                    and shopping areas.
+                </p>
+
+            </div>
+
+        </div>
+
+
+        <div class="card">
+
+            <img
+            src="https://lh3.googleusercontent.com/grass-cs/AABkmLfNvNXHhdVeCN_2YoJXwVfXpeGOO8nwgWZMyHTJIphAOO1LbtkxVsw3yHdrLon3nfLsdrfwPzWXT77THm1u03_oQv-nE38oJzrNZe-mzN2wtQAZgfmdSWJD5fn-7NtqnAz9To5R1Q=s1360-w1360-h1020-rw"
+            alt="Boutique hotel room">
+
+            <div class="card-info">
+
+                <h3>Cedar Inn</h3>
+
+                <p>
+                    A charming boutique hotel surrounded
+                    by greenery, offering a peaceful stay
+                    and beautiful views of the mountains.
+                </p>
+
+            </div>
+
+        </div>
+
+</section>
+
+
+<!-- TRAVEL TIPS -->
+
+<section class="tips">
+
+    <h2>Travel Tips for Darjeeling</h2>
+
+    <p>• Best time to visit: March to May and October to December.</p>
+
+    <p>• Carry warm clothes because temperatures can drop in the evenings.</p>
+
+    <p>• Wake up early if you want to experience the famous Tiger Hill sunrise.</p>
+
+    <p>• Try the local momos, thukpa and authentic Darjeeling tea.</p>
+
+    <p>• Book your Toy Train journey and accommodation in advance.</p>
+
+    <p>• Carry comfortable walking shoes for exploring the hilly streets.</p>
+
+    <p>• Check weather conditions before planning mountain excursions.</p>
+
+</section>
+
+
+<!-- BACK BUTTON -->
+
+<div class="back">
+
+    <a href="summer.html">
+        Back to Summer Destinations
+    </a>
+
+</div>
+
+
+<!-- SIMPLE FOOTER -->
+
+<footer>
+
+    <p>© 2026 QuickCruise | Your Journey, Your Story</p>
+
+</footer>
+
+
+</body>
+</html>

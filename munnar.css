@@ -1,0 +1,221 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f7f1e9;
+    color: #211d3b;
+}
+header {
+        background-color: #4b2d50;
+        color: white;
+        padding: 22px 7%;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin-left: 22px;
+}
+
+nav a:hover {
+        color: #e9c9df;
+}
+/* HERO */
+
+.hero {
+    height: 400px;
+    background:
+        linear-gradient(rgba(10,20,40,0.4), rgba(10,20,40,0.5)),
+        url("https://res.cloudinary.com/dyiffrkzh/image/upload/c_fill,f_auto,fl_progressive.strip_profile,g_center,h_400,q_auto,w_700/v1722233695/banbanjara/g4m26a4a7lybkwo1z1gi.webp")
+        center/cover no-repeat;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    color: white;
+}
+
+.hero h1 {
+    font-size: 60px;
+    margin-bottom: 15px;
+}
+
+.hero p {
+    font-size: 20px;
+}
+
+/* INTRO */
+
+.intro {
+    text-align: center;
+    padding: 50px 30px 80px;
+}
+
+.intro h2 {
+    font-size: 28px;
+    margin-bottom: 12px;
+}
+
+.intro p {
+    font-size: 18px;
+    line-height: 1.8;
+    max-width: 950px;
+    margin: auto;
+}
+
+/* SECTIONS */
+
+.section {
+    padding: 0 4.8%;
+    margin-bottom: 50px;
+}
+
+.section h2 {
+    text-align: center;
+    font-size: 34px;
+    margin-bottom: 25px;
+}
+
+/* GRID */
+
+.card-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 24px;
+}
+
+/* CARDS */
+
+.card {
+    background: white;
+    border-radius: 13px;
+    overflow: hidden;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.12);
+    transition: transform 0.3s ease;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+}
+
+.card img {
+    width: 100%;
+    height: 190px;
+    object-fit: cover;
+    display: block;
+}
+
+.card-content {
+    padding: 18px;
+}
+
+.travel-tips {
+    background-color: #eadfea;
+    margin: 0;
+    padding: 60px 45px;
+    border-radius: 20px;
+    text-align: left;
+    color: #392638;
+}
+
+.travel-tips h2 {
+    font-size: 36px;
+    margin-bottom: 25px;
+}
+
+.travel-tips p {
+    font-size: 23px;
+    margin-bottom: 18px;
+}
+
+/* Back Link */
+.back-link {
+    text-align: center;
+    padding: 20px 20px 50px;
+}
+
+.back-link a {
+    display: inline-block;
+    text-decoration: none;
+    color: white;
+    background-color: #4b2d50;
+    padding: 13px 25px;
+    border-radius: 7px;
+    font-size: 16px;
+}
+
+.card h3 {
+    font-size: 18px;
+    color: #302052;
+    margin-bottom: 12px;
+}
+
+.card p {
+    font-size: 14px;
+    line-height: 1.7;
+}
+
+/* FOOTER */
+
+footer {
+    background-color: #4b2c50;
+    color: white;
+    text-align: center;
+    padding: 25px;
+    font-size: 16px;
+}
+
+/* TABLET */
+
+@media (max-width: 900px) {
+    .card-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+/* MOBILE */
+
+@media (max-width: 600px) {
+    .card-container {
+        grid-template-columns: 1fr;
+    }
+
+    .hero {
+        height: 250px;
+    }
+
+    .hero h1 {
+        font-size: 36px;
+    }
+
+    .hero p {
+        font-size: 15px;
+    }
+
+    .intro h2 {
+        font-size: 24px;
+    }
+
+    .intro p {
+        font-size: 15px;
+    }
+
+    .section h2 {
+        font-size: 26px;
+    }
+
+    .card img {
+        height: 220px;
+    }
+}
+
+       

@@ -1,0 +1,198 @@
+
+:root {
+    --oat: #F2E9D9;
+    --plum: #59334F;
+    --plum-light: #B99BAF;
+    --white: #FFFCF7;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background: var(--oat);
+    color: var(--plum);
+}
+
+/* HEADER */
+
+header {
+    background: var(--white);
+    padding: 20px 7%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    font-size: 28px;
+    font-weight: bold;
+    color: var(--plum);
+    text-decoration: none;
+}
+
+nav a {
+    text-decoration: none;
+    color: var(--plum);
+    margin-left: 20px;
+}
+
+/* PAGE BANNER */
+
+.page-banner {
+    height: 300px;
+    background-position: center;
+    background-size: cover;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    color: white;
+    padding: 20px;
+}
+
+.page-banner h1 {
+    font-size: 42px;
+    margin-bottom: 12px;
+}
+
+.page-banner p {
+    font-size: 17px;
+}
+
+/* INTRODUCTION */
+
+.intro {
+    text-align: center;
+    padding: 40px 15px 20px;
+}
+
+.intro h2 {
+    font-size: 28px;
+    margin-bottom: 12px;
+}
+
+.intro p {
+    line-height: 1.6;
+}
+
+/* DESTINATION CARDS */
+
+.places {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 25px;
+    padding: 30px 7% 60px;
+}
+
+.place-card {
+    background: var(--white);
+    width: 300px;
+    border-radius: 14px;
+    overflow: hidden;
+    box-shadow: 0 4px 15px rgba(89,51,79,0.12);
+    transition: 0.3s;
+}
+
+.place-card:hover {
+    transform: translateY(-5px);
+}
+
+.place-card img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+}
+
+.place-info {
+    padding: 20px;
+}
+
+.place-info h3 {
+    color: var(--plum);
+    margin-bottom: 10px;
+}
+
+.place-info p {
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+.explore-btn {
+    display: inline-block;
+    margin-top: 15px;
+    padding: 10px 20px;
+    background: var(--plum);
+    color: white;
+    text-decoration: none;
+    border-radius: 6px;
+}
+
+.explore-btn:hover {
+    background: #43283F;
+}
+
+/* BACK BUTTON */
+
+.back-link {
+    display: inline-block;
+    margin: 0 7% 40px;
+    color: var(--plum);
+    text-decoration: none;
+    font-weight: bold;
+}
+
+/* FOOTER */
+
+footer {
+    background: var(--plum);
+    color: var(--oat);
+    text-align: center;
+    padding: 25px;
+}
+
+/* MOBILE */
+
+@media (max-width: 600px) {
+    header {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    nav a {
+        margin: 0 7px;
+        font-size: 13px;
+    }
+
+    .page-banner {
+        height: 240px;
+    }
+
+    .page-banner h1 {
+        font-size: 30px;
+    }
+
+    .place-card {
+        width: 100%;
+        max-width: 350px;
+    }
+}
+.brand-logo {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.brand-logo img {
+    width: 75px;
+    height: 75px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 2px solid #c8ad83;
+}
